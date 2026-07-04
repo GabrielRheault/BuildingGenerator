@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"FriendlyName": "Building Generator",
+	"Version": 1,
+	"VersionName": "0.1",
+	"Category": "Yes Chef",
+	"Description": "Draw a spline and generate a building along it.",
+	"CreatedBy": "Gabriel Rheault",
+	"CanContainContent": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "BuildingGeneratorRuntime",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "BuildingGeneratorEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ProceduralMeshComponent",
+			"Enabled": true
+		},
+		{
+			"Name": "GeometryProcessing",
+			"Enabled": true
+		}
+	]
+}

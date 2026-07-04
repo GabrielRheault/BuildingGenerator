@@ -1,0 +1,3 @@
+#include "BuildingGeneratorRuntimeModule.h"
+
+IMPLEMENT_MODULE(FBuildingGeneratorRuntimeModule, BuildingGeneratorRuntime)
